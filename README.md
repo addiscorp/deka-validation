@@ -78,4 +78,4 @@ cargo test
 
 ## License
 
-Licensed under Apache-2.0. See [LICENSE](./LICENSE).
+Licensed under MIT. See [LICENSE](./LICENSE).
